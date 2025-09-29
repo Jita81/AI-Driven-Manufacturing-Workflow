@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cad-integration": {
+      "command": "/Users/paul.glover/AI Driven Software Manufacturing/cad_integration_mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "src.cad_integration_mcp.server"
+      ],
+      "cwd": "/Users/paul.glover/AI Driven Software Manufacturing/cad_integration_mcp"
+    }
+  }
+}

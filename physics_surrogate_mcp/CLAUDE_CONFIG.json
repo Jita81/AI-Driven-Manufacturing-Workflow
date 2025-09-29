@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "physics-surrogate": {
+      "command": "/Users/paul.glover/AI Driven Software Manufacturing/physics_surrogate_mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "src.physics_surrogate_mcp.server"
+      ],
+      "cwd": "/Users/paul.glover/AI Driven Software Manufacturing/physics_surrogate_mcp"
+    }
+  }
+}
+

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "uncertainty-analysis": {
+      "command": "/Users/paul.glover/AI Driven Software Manufacturing/uncertainty_analysis_mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "src.uncertainty_analysis_mcp.server"
+      ],
+      "cwd": "/Users/paul.glover/AI Driven Software Manufacturing/uncertainty_analysis_mcp"
+    }
+  }
+}

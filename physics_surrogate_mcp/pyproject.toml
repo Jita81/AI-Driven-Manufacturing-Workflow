@@ -1,0 +1,25 @@
+[project]
+name = "physics-surrogate-mcp"
+version = "0.1.0"
+description = "MCP server demonstrating AI-powered physics simulation vs traditional CFD"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "numpy>=1.21.0",
+    "torch>=1.9.0",
+]
+
+[project.scripts]
+physics-surrogate-mcp = "physics_surrogate_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]
+

@@ -1,0 +1,23 @@
+[project]
+name = "simulation-economics-mcp"
+version = "0.1.0"
+description = "MCP server calculating ROI for AI Platform vs traditional simulation approaches"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "numpy>=1.21.0",
+]
+
+[project.scripts]
+simulation-economics-mcp = "simulation_economics_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]
